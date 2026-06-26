@@ -1,0 +1,443 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#F6EEE3;
+color:#3D3027;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(246,238,227,0.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+border-bottom:1px solid rgba(0,0,0,0.08);
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:32px;
+font-weight:700;
+letter-spacing:2px;
+color:#4B3A2A;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#4B3A2A;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#C6A96A;
+}
+
+.nav-icons{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.search-box{
+display:flex;
+align-items:center;
+background:white;
+padding:10px 15px;
+border-radius:50px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.search-box input{
+border:none;
+outline:none;
+background:none;
+padding-left:10px;
+width:180px;
+}
+
+.cart-btn{
+border:none;
+background:#C6A96A;
+color:white;
+padding:12px 18px;
+border-radius:50px;
+cursor:pointer;
+font-weight:600;
+}
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+url("https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1600");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+.hero-content{
+max-width:850px;
+padding:20px;
+color:white;
+z-index:2;
+}
+
+.tag{
+display:inline-block;
+padding:10px 20px;
+background:rgba(255,255,255,0.15);
+border-radius:30px;
+margin-bottom:25px;
+font-size:14px;
+letter-spacing:1px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:80px;
+line-height:1.1;
+margin-bottom:25px;
+}
+
+.hero p{
+font-size:20px;
+max-width:650px;
+margin:auto;
+margin-bottom:35px;
+}
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.shop-btn{
+padding:15px 35px;
+border:none;
+background:#C6A96A;
+color:white;
+font-weight:600;
+border-radius:50px;
+cursor:pointer;
+transition:.4s;
+}
+
+.shop-btn:hover{
+transform:translateY(-4px);
+}
+
+.assistant-btn{
+padding:15px 35px;
+border:none;
+background:white;
+color:#4B3A2A;
+font-weight:600;
+border-radius:50px;
+cursor:pointer;
+}
+
+/* FEATURES */
+
+.features{
+padding:80px 8%;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+background:white;
+}
+
+.feature{
+text-align:center;
+padding:30px;
+background:#F9F4EC;
+border-radius:20px;
+}
+
+.feature i{
+font-size:35px;
+margin-bottom:15px;
+color:#C6A96A;
+}
+
+.feature h3{
+margin-bottom:10px;
+}
+
+/* HEADINGS */
+
+.section-heading{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-heading span{
+letter-spacing:3px;
+color:#C6A96A;
+font-size:14px;
+}
+
+.section-heading h2{
+font-family:'Playfair Display',serif;
+font-size:55px;
+margin-top:10px;
+}
+
+/* COLLECTIONS */
+
+.collections{
+padding:100px 8%;
+}
+
+.collection-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.collection-card{
+background:white;
+border-radius:25px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+.collection-card:hover{
+transform:translateY(-10px);
+}
+
+.collection-card img{
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.collection-info{
+padding:20px;
+}
+
+.collection-info h3{
+margin-bottom:8px;
+}
+
+/* PRODUCTS */
+
+.products{
+padding:100px 8%;
+background:#F9F4EC;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.product-card{
+background:white;
+padding:18px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 8px 25px rgba(0,0,0,.05);
+transition:.4s;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+}
+
+.product-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.product-card h3{
+margin-bottom:12px;
+}
+
+.price{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-bottom:15px;
+}
+
+.old-price{
+text-decoration:line-through;
+color:gray;
+}
+
+.new-price{
+font-weight:bold;
+color:#C6A96A;
+}
+
+.add-cart{
+width:100%;
+padding:12px;
+border:none;
+background:#4B3A2A;
+color:white;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+.add-cart:hover{
+background:#C6A96A;
+}
+
+/* MOBILE */
+
+@media(max-width:1000px){
+
+.collection-grid,
+.product-grid,
+.features{
+grid-template-columns:repeat(2,1fr);
+}
+
+.hero h1{
+font-size:55px;
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 50px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    list-style:none;
+    flex-wrap:nowrap;
+}
+
+.collection-grid,
+.product-grid,
+.features{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.search-box input{
+width:120px;
+}
+}
+
+/* FOOTER */
+
+footer{
+    background:#34271a;
+    color:white;
+    padding:60px 8%;
+    margin-top:50px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    text-align:center;
+}
+
+.footer-grid h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+.footer-grid p{
+    color:#ccc;
+    margin:8px 0;
+}
+
+.footer-grid i{
+    font-size:22px;
+    margin:0 8px;
+}
+
+.copyright{
+    text-align:center;
+    margin-top:30px;
+    padding-top:20px;
+    border-top:1px solid rgba(255,255,255,.2);
+}
+
+@media(max-width:768px){
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+.page-header {
+  margin-top: 90px;
+  text-align: center;
+  padding: 40px 20px;
+  background: #3d3027;
+  color: white;
+}* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.product-card button{
+    transition:0.2s;
+}
+
+.product-card button:active{
+    transform:scale(0.95);
+}
